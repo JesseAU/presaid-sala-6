@@ -17,6 +17,8 @@ Gemini CLI funciona
 > rm prueba.txt
 ```
 
+![Prueba de creación de archivo en Gemini CLI](./img/cli-prueba.png)
+
 ---
 
 ## 2. Predicción vs Realidad
@@ -55,6 +57,10 @@ Gemini CLI funciona
    - *CLI:* Al ir paso a paso, forzando la revisión de cada comando, el flujo mental es más pausado y analítico. En el IDE, la tentación de aceptar todo sin leer es mayor, requiriendo un Navigator atento.
 4. **Para automatizar tareas repetitivas, ¿CLI o IDE? ¿Por qué?**
    - *CLI:* Definitivamente el CLI, ya que permite encadenar comandos, correr linters en masa, generar commits automáticos y programar cronjobs de auditoría.
+
+### Experiencia destacada: Bug de memoria y auto-resolución de la IA
+Durante el STOP 2, intentamos configurar la memoria, pero la IA encontró un bug interno en el CLI (falta de la herramienta `save_memory`). Sin embargo, ella misma aplicó un "workaround" modificando su memoria global, demostrando un alto nivel de agencia.
+![Bug de la herramienta de memoria y auto-resolución de la IA](./img/cli-memoria-bug.png)
 
 ---
 
